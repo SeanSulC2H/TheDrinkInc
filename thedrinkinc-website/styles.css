@@ -1,3 +1,10 @@
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jost-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/jost-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/jost-latin-600-normal.woff2) format("woff2")}
 :root{
   --bg:#0f0f0e; --light:#f5efe6; --cream:#181714; --espresso:#0a0a09; --stout:#050504;
   --gold:#e3b23c; --gold-light:#f0cd7a; --foam:#f2d68f; --text:#f5efe6; --muted:#b5aa9a;
@@ -280,3 +287,42 @@ input:focus,select:focus,textarea:focus{outline-color:var(--rose)}
 .tile-two span,.tile-three span{display:none}
 .tile-two,.tile-three{justify-content:flex-end}
 .tile-two b,.tile-three b{text-shadow:0 2px 12px rgba(35,20,14,.7)}
+
+/* ===== Professional polish: self-hosted type, container width, rhythm ===== */
+:root{--px:max(24px,calc((100vw - 1180px)/2))}
+body{font-size:1.0625rem;line-height:1.7}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.012em;line-height:1.04}
+h2{font-size:clamp(2.7rem,4.8vw,4.3rem)}
+.hero h1{font-size:clamp(3.4rem,6.4vw,6rem)}
+.site-header,.hero,.footer{padding-left:var(--px);padding-right:var(--px)}
+.section-pad{padding:clamp(72px,9vw,120px) var(--px)}
+.section-kicker,.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.section-kicker{margin-bottom:16px}
+.nav{font-size:.95rem;letter-spacing:.02em}
+.button{font-size:.95rem;letter-spacing:.04em;padding:16px 32px}
+.hero-intro{font-size:1.2rem;line-height:1.65;max-width:31em}
+.intro-text p,.section-heading p,.gallery-head p,.contact-copy p,.how-heading p{font-size:1.05rem}
+.section-heading,.gallery-head{margin-bottom:56px}
+.occasion-card{border-radius:240px 240px 18px 18px}
+.occasion-card h3{font-size:2.5rem}
+.step h3{font-size:2rem}
+.package-card{border-radius:18px;box-shadow:0 12px 32px rgba(91,58,43,.08)}
+.package-card h3{font-size:2rem}
+.package-card .price{font-size:4rem}
+.package-extras h3{font-size:1.9rem}
+.faq-list summary{font-size:1.65rem}
+.gallery-tile{border-radius:18px}
+.gallery-tile b{font-size:2.2rem}
+.contact-aside b{font-size:2rem}
+input,select,textarea{border-radius:12px;padding:14px 16px;font-size:1rem}
+.enquiry-form label{font-size:.85rem;letter-spacing:.03em;gap:8px}
+
+/* footer */
+.footer{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px 64px;padding-top:72px;padding-bottom:32px;align-items:start;font-size:.95rem}
+.footer-about p{margin-top:16px;max-width:22em;color:#d9c9b8}
+.footer-col{display:flex;flex-direction:column;gap:10px}
+.footer-col h4{font-family:var(--sans);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--gold-light);margin-bottom:6px}
+.footer-bottom{grid-column:1/-1;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:28px;margin-top:16px;border-top:1px solid rgba(233,220,207,.22);font-size:.85rem;color:#c9b8a6}
+.footer-brand .brand-logo{width:88px;height:88px}
+@media (max-width:900px){.footer{grid-template-columns:1fr;gap:32px;padding-top:56px}.section-pad{padding-top:64px;padding-bottom:64px}}
+body,h1,h2,h3,.price,.feature-strip b,.step>span,.card-number{font-variant-numeric:lining-nums}
