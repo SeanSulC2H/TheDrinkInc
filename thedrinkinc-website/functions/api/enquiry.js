@@ -1,6 +1,7 @@
 // Cloudflare Pages Function: receives the enquiry form and emails it to you.
 // Answers POST requests to /api/enquiry. Needs the variables listed in README.md.
 // Enquiries go to info@thedrinkinc.ie unless RECIPIENT_EMAIL is set to something else.
+//new commit
 
 const json = (body, status = 200) =>
   new Response(JSON.stringify(body), {
